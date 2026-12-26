@@ -6,7 +6,7 @@ A top down time loop game. It's Christmas Eve and you're a 12 year old kid in a 
 
 This is a prototype and proof of concept from Sund Origin Studio. Placeholder art, synth sounds, one hour, one house. C++ and raylib, compiled to WebAssembly.
 
-**Play it in the browser:** [sundorigin.org/600-seconds.html](https://sundorigin.org/600-seconds.html) or [itch.io](https://rillianz.itch.io/600-seconds-concept)
+**Play it in the browser:** [sundorigin.org/600-seconds.html](https://sundorigin.org/600-seconds.html) or [itch.io](https://sundoriginstudio.itch.io/600-seconds-concept)
 
 | | |
 | --- | --- |
@@ -30,8 +30,6 @@ Inspired by Twelve Minutes, Outer Wilds and The Forgotten City. Contains off scr
 | Hold Shift while hiding | Hold your breath (he hears you breathe when he is right outside) |
 | Tab | Skip talking (from loop 2) and any line you've already read |
 | P or Esc | Pause: music, sound, text speed, flashes |
-
-Debug: add `?debug` to the URL, or press Shift+D on the title screen. `M` opens the jukebox (every song), `2` hops out back to the snow beast, `3` hops to the gate, `4` goes to the basement with the tape, `5` hops to the living room, `6` marks all five chores done, `7` opens the Fliptendo (Flappy Plane), `8` jumps 5 minutes, `9` jumps to 16:49, `0` jumps straight to the knock at the door, `H` sets up the next hinge (A to E in turn). On the title screen, `Shift+R` twice is a true hard reset (memories, darkness, endings, achievements, save). `O` opens the debug panel (title or in game): the hunt clock (real time, half or the old speed), reality shift frequency, force the next loop's reality, restart the loop, set dark points, give or clear all memories, make the visitor blind. Panel settings are saved in the browser and only apply in debug mode.
 
 Phone: touch the screen and phone mode turns on. D-pad bottom left, E / RUN / WAIT bottom right (in the hunt WAIT becomes THROW, and RUN holds your breath while hiding), SKIP during talk, tap anywhere to use or continue, tap the top left for the memory log, tap a choice to pick it. The first tap goes fullscreen and asks for landscape.
 
@@ -66,6 +64,12 @@ web/index.html       itch.io friendly page shell
 ```
 
 `src/game` has no raylib in it. The story talks to the screen through a queue of "beats" (Say, Bubble, Narrate, Black, Fade, Choice, Clue, Sound, EndLoop). That's the part that moves to Unreal later. Only `main.cpp` gets rewritten.
+
+## For developers: debug keys
+
+Only in builds made without `PUBLIC=1`. The public builds do not have them.
+
+Add `?debug` to the URL, or press Shift+D on the title screen. `M` opens the jukebox (every song), `2` hops out back to the snow beast, `3` hops to the gate, `4` goes to the basement with the tape, `5` hops to the living room, `6` marks all five chores done, `7` opens the Fliptendo (Flappy Plane), `8` jumps 5 minutes, `9` jumps to 16:49, `0` jumps straight to the knock at the door, `H` sets up the next hinge (A to E in turn). On the title screen, `Shift+R` twice is a true hard reset (memories, darkness, endings, achievements, save). `O` opens the debug panel (title or in game): the hunt clock (real time, half or the old speed), reality shift frequency, force the next loop's reality, restart the loop, set dark points, give or clear all memories, make the visitor blind. Panel settings are saved in the browser and only apply in debug mode.
 
 ## Adding stuff
 
